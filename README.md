@@ -103,6 +103,6 @@ Step 3: Click "Analyze Uploaded Data". A confirmation notification will appear
   5. 5_ISO_Validation_Results  - Criterion 1 & Criterion 2 PASS/FAIL verdicts
   6. 6_Cohort_Distribution_Audit - Sample size, sex, cuff, and BP gate checks
 
-================================================================================
+--------------------------------------------------------------------------------
 For questions or academic correspondence: himel.physiology@aiimsdeoghar.edu.in
-================================================================================
+--------------------------------------------------------------------------------
